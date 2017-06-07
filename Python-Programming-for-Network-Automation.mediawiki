@@ -1,13 +1,13 @@
 # Python Programming for Network Automation
 ## Script to check Established bgp neighbors on Juniper:
 
+```python
 #!/usr/bin/python
 
 import paramiko
 import getpass
 
 password = getpass.getpass('Enter passowrd: ')
-
 
 #Open user selected file for reading (IP addresses file)
 host_file = open('hosts.txt' , 'r')
@@ -33,4 +33,4 @@ for host in host_list:
       print mystring
       #Closing the file
       host_file.close()
-
+```
