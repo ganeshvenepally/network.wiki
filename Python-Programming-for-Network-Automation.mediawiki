@@ -1,5 +1,4 @@
-# Python Programming for Network Automation
-## Script to check Established bgp neighbors on Juniper:
+# Script to check Established bgp neighbors on Juniper:
 
 ```python
 #!/usr/bin/python
