@@ -24,7 +24,7 @@ for host in host_list:
    #Paramiko module usage
    conn = paramiko.SSHClient()
    conn.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-   conn.connect(host.strip(), 22, "raotammt", password)
+   conn.connect(host.strip(), 22, "username", password)
    stdin, stdout, stderr = conn.exec_command('show bgp summary | no-more | match Establ')
    status = stdout.channel.exit_status_ready()
    if status==0:
