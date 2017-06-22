@@ -8,4 +8,3 @@
 
 * [Switch-case Script to perform checks on Cisco and Juniper Devices](https://github.com/ganeshvenepally/network/wiki/Switch-case-Script-to-perform-checks-on-Cisco-and-Juniper-Devices)
 
-* [Switch-case Script to perform checks on Cisco and Juniper Devices](https://github.com/ganeshvenepally/network/wiki/Switch-case-Script-to-perform-checks-on-Cisco-and-Juniper-Devices)
