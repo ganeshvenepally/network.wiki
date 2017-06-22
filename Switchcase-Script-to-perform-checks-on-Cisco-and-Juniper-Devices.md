@@ -1,0 +1,1 @@
+Switchcase Script to perform checks on Cisco and Juniper Devices
